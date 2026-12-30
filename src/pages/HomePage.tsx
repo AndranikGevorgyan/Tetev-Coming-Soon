@@ -182,7 +182,7 @@ export function HomePage() {
           <RichText
             as="p"
             className="help"
-            html="Still need help? Call us at <b>+374 94 599 000</b>, chat with us on WhatsApp, or email us at <b>support@tetev.am</b>. We're happy to help!"
+            html="Still need help? Email us at <b>support@tetev.am</b>. We're happy to help!"
           />
           <Link className="faq-all" to="/faq">
             {t('See all questions')} <span aria-hidden="true">→</span>
