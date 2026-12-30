@@ -108,10 +108,7 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
     tabLabel: 'Pricing',
     heading: 'Pricing & Payments',
     items: [
-      {
-        q: 'How is locker pricing calculated?',
-        a: 'The price depends on the locker size and the storage duration you choose. Small: $8 for 4 hours, $12 for 8 hours, $16 for 24 hours. Medium: $12, $15 and $20. Large XL: $16, $18 and $25. Longer bookings are charged per day, and you pay once, upfront.',
-      },
+
       {
         q: 'Is the price per bag or per locker?',
         a: 'Per locker. You rent the whole locker, not individual bags, so you pay the same price however many bags you fit inside.',
